@@ -10,6 +10,11 @@ import SpotlightLogo from "@/components/design/spotlight-logo"
 import UIChips from "@/components/design/ui-chips"
 import BrutalBudget from "@/components/design/brutal-budget"
 import DoodleWeather from "@/components/design/doodle-weather"
+import ClayLogin from "@/components/design/clay-login"
+import MobileFinance from "@/components/design/mobile-finance"
+import LiquidMenubarShowcase from "@/components/design/liquid-menubar"
+import LiquidVideoGlass from "@/components/design/liquid-video-glass"
+import SporaPlantStudio from "@/components/design/spora-plant-studio"
 
 // ─── Component registry ──────────────────────────────────────────────────────
 // Each entry here becomes one card in the grid.
@@ -79,6 +84,51 @@ const COMPONENTS: ComponentEntry[] = [
     span: "full",
     height: 680,
     component: <DoodleWeather />,
+  },
+  {
+    id: "clay-login",
+    title: "Clay Login",
+    description: "Claymorphism login card — 3D fluffy clouds, cute owl mascot, email + Google/Apple social auth, animated states & mobile-responsive",
+    tags: ["claymorphism", "auth", "3d-illustration", "animated", "form"],
+    span: "full",
+    height: 640,
+    component: <ClayLogin />,
+  },
+  {
+    id: "mobile-finance",
+    title: "Mobile Finance",
+    description: "Investment app · 3-screen phone showcase — portfolio overview, investment home with bar chart, and buy screen with interactive keypad",
+    tags: ["mobile", "finance", "interactive", "chart", "keypad", "vibrant"],
+    span: "full",
+    height: 780,
+    component: <MobileFinance />,
+  },
+  {
+    id: "liquid-menubar",
+    title: "Liquid Glass Menubar",
+    description: "Liquid glass menubar with Base UI — File, Edit, and View menus with submenus, checkboxes & radio items",
+    tags: ["liquid-glass", "menubar", "base-ui", "interactive"],
+    span: "full",
+    height: 380,
+    component: <LiquidMenubarShowcase />,
+  },
+  {
+    id: "liquid-video-glass",
+    title: "Liquid Video Glass",
+    description: "Physical liquid glass shader over live video.mp4 — draggable Regular Glass button with real-time dynamic refraction & Blinn-Phong specular lighting",
+    tags: ["liquid-glass", "webgl", "video", "draggable", "refraction", "interactive"],
+    span: "full",
+    height: 580,
+    component: <LiquidVideoGlass />,
+  },
+  {
+    id: "spora-plant-studio",
+    title: "Spora Plant AI Studio",
+    description: "Biophilic hardware & software showcase — Apple Studio Display & iOS app on moss bed with interactive botanical telemetry and live AI diagnosis simulator",
+    tags: ["biophilic", "hardware-mockup", "ai-diagnostics", "interactive", "botanical"],
+    span: "full",
+    height: 840,
+    component: <SporaPlantStudio />,
   },
   // ← Next component goes here
 ]
