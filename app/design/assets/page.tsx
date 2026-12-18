@@ -14,6 +14,7 @@ import ClayLogin from "@/components/design/clay-login"
 import MobileFinance from "@/components/design/mobile-finance"
 import LiquidMenubarShowcase from "@/components/design/liquid-menubar"
 import LiquidVideoGlass from "@/components/design/liquid-video-glass"
+import LiquidPrismDeck from "@/components/design/liquid-prism-deck"
 
 // ─── Component registry ──────────────────────────────────────────────────────
 // Each entry here becomes one card in the grid.
@@ -119,6 +120,15 @@ const COMPONENTS: ComponentEntry[] = [
     span: "full",
     height: 580,
     component: <LiquidVideoGlass />,
+  },
+  {
+    id: "liquid-prism-deck",
+    title: "Liquid Prism Deck",
+    description: "Multi-element physical liquid glass stage — draggable Regular Glass hero button & floating pills with live backdrop scene switcher",
+    tags: ["liquid-glass", "webgl", "draggable", "refraction", "interactive"],
+    span: "full",
+    height: 580,
+    component: <LiquidPrismDeck />,
   },
 
   // ← Next component goes here

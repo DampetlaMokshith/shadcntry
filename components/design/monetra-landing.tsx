@@ -26,13 +26,10 @@
 
 import { useState } from "react"
 import {
-  IconMenu2,
-  IconX,
   IconCreditCard,
   IconShoppingCart,
   IconChartBar,
   IconArrowRight,
-  IconStar,
   IconStarFilled,
   IconArrowUpRight,
   IconShield,
@@ -43,7 +40,6 @@ import {
   IconBrandInstagram,
   IconBrandYoutube,
   IconCheck,
-  IconChevronRight,
   IconCircleDotted,
 } from "@tabler/icons-react"
 
@@ -187,7 +183,6 @@ function CreditCard3D() {
 
 // ─── NAVBAR ───────────────────────────────────────────────────────────────────
 function Navbar() {
-  const [open, setOpen] = useState(false)
   const links = ["Features", "Pricing", "About", "Blog", "Contact"]
 
   return (

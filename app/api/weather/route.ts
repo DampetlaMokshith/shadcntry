@@ -71,8 +71,6 @@ function buildDailyForecast(list: OWMForecastItem[]) {
   }[] = []
 
   for (const [date, items] of byDate) {
-    // Pick noon slot or first available
-    const noon = items.find((i) => i.dt_txt.includes("12:00:00")) ?? items[0]
     const hi = Math.round(Math.max(...items.map((i) => i.main.temp_max)))
     const lo = Math.round(Math.min(...items.map((i) => i.main.temp_min)))
     // Use the most severe weather condition of the day

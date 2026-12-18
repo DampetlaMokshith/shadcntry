@@ -6,7 +6,6 @@ import type {
   CategoryScore,
   CategorizedKeywords,
   KeywordCategory,
-  ParsedExperience,
   Suggestion,
 } from "./types";
 import {

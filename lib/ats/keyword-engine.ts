@@ -283,7 +283,6 @@ export function extractKeywords(text: string): CategorizedKeywords {
   const bigrams = getNgrams(words, 2);
   const trigrams = getNgrams(words, 3);
 
-  const allTokens = [...unigrams, ...bigrams, ...trigrams];
   const seen = new Set<string>();
 
   const result: CategorizedKeywords = {
