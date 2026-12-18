@@ -14,7 +14,6 @@ import ClayLogin from "@/components/design/clay-login"
 import MobileFinance from "@/components/design/mobile-finance"
 import LiquidMenubarShowcase from "@/components/design/liquid-menubar"
 import LiquidVideoGlass from "@/components/design/liquid-video-glass"
-import SporaPlantStudio from "@/components/design/spora-plant-studio"
 
 // ─── Component registry ──────────────────────────────────────────────────────
 // Each entry here becomes one card in the grid.
@@ -121,15 +120,7 @@ const COMPONENTS: ComponentEntry[] = [
     height: 580,
     component: <LiquidVideoGlass />,
   },
-  {
-    id: "spora-plant-studio",
-    title: "Spora Plant AI Studio",
-    description: "Biophilic hardware & software showcase — Apple Studio Display & iOS app on moss bed with interactive botanical telemetry and live AI diagnosis simulator",
-    tags: ["biophilic", "hardware-mockup", "ai-diagnostics", "interactive", "botanical"],
-    span: "full",
-    height: 840,
-    component: <SporaPlantStudio />,
-  },
+
   // ← Next component goes here
 ]
 
